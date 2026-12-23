@@ -1,3 +1,10 @@
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/banner_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/banner_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner_wide_dark.svg">
+  <img src="docs/images/banner_wide_light.svg" width="100%" alt="(null)hate: 이미지 속 사람 유무를 반영한 한국어 SNS 혐오표현 탐지">
+</picture>
+
 # (null)hate: 이미지 속 사람 유무를 반영한 한국어 SNS 혐오표현 탐지
 
 | | |
@@ -7,7 +14,19 @@
 | **핵심 결과** | **3차 필터 단독 Weighted F1 0.873 (n=110)**, 혐오 66건 중 58건 탐지 |
 | **수상** | 부트캠프 대상, 아시아경제 데모데이 1위 |
 
-![3차 필터 구조](docs/images/stage3_pipeline.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/kpi_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/kpi_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/kpi_wide_dark.svg">
+  <img src="docs/images/kpi_wide_light.svg" width="100%" alt="핵심 결과. Weighted F1: 0.873 (3차 필터 단독, n=110). 혐오 댓글 탐지: 58건 (3차 필터 단독, 혐오 66건 중). F1의 95% 신뢰구간: 0.81~0.93 (3차 필터 단독, n=110)">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/stage3_pipeline_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/stage3_pipeline_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/stage3_pipeline_wide_dark.svg">
+  <img src="docs/images/stage3_pipeline_wide_light.svg" width="100%" alt="3차 필터 구조: YOLOv8n이 판별한 사람 유무를 문구로 바꿔 댓글과 합치고, 언어모델 6개와 Random Forest로 판정">
+</picture>
 
 ## 문제 정의
 - "맛있겠다"처럼 같은 댓글도 음식 사진이면 정상, 인물 사진이면 혐오가 될 수 있음
@@ -44,9 +63,19 @@
 |---:|---:|---:|---:|
 | **0.873** | 0.873 | 0.906 | 0.879 |
 
-<img src="docs/images/confusion_matrix.png" width="420" alt="혼동행렬: 정상 38건, 혐오 58건을 맞히고 오탐 6건, 미탐 8건">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/confusion_matrix_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/confusion_matrix_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/confusion_matrix_wide_dark.svg">
+  <img src="docs/images/confusion_matrix_wide_light.svg" width="420" alt="혼동행렬: 정상 38건, 혐오 58건을 맞히고 오탐 6건, 미탐 8건">
+</picture>
 
-![오분류 유형](docs/images/error_types.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/error_types_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/error_types_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/error_types_wide_dark.svg">
+  <img src="docs/images/error_types_wide_light.svg" width="100%" alt="오분류 유형: 미탐 8건 중 4건이 완곡한 신체 묘사, 오탐은 6건">
+</picture>
 
 - 미탐 8건 중 4건이 돌려 말한 신체 묘사: 직접적인 단어가 없는 표현에 취약
 - 95% 신뢰구간은 0.81~0.93으로, 표본이 작아 폭이 넓음
