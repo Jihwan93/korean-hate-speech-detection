@@ -83,3 +83,6 @@
 └── src/stage3/    01 검증 방법 비교 → 02 앙상블 탐색 → 03·04 학습 → 05 추론 → 06·07 평가
 ```
 Python, PyTorch, Hugging Face Transformers, scikit-learn, Optuna, YOLOv8, BLIP, pandas, Tableau
+
+## 라이선스
+이 저장소의 코드는 [AGPL-3.0](LICENSE)을 따릅니다. 사람 유무 판별에 쓰는 YOLOv8(ultralytics)이 AGPL-3.0이기 때문입니다. 언어모델과 데이터는 포함하지 않으며, 각각의 라이선스를 따릅니다.
