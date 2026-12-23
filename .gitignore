@@ -1,0 +1,24 @@
+# 비밀정보
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 원본 데이터, 모델 가중치
+data/*
+!data/README.md
+!data/sample/
+models/
+*.pt
+*.pkl
+*.bin
+*.safetensors

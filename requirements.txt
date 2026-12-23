@@ -1,0 +1,12 @@
+# 원본 프로젝트의 정확한 버전은 확인되지 않아 고정하지 않음
+torch
+transformers
+scikit-learn
+optuna
+ultralytics
+pandas
+numpy
+openpyxl
+pillow
+deep-translator
+tqdm
